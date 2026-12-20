@@ -924,3 +924,32 @@ footer {
         display: none;
     }
 }
+
+.editorial-image,
+.feature-story-image,
+.hero-image,
+.featured-gallery {
+    background: #fff;
+}
+
+.editorial-image img,
+.feature-story-image img,
+.hero-image img,
+.featured-gallery img {
+    background: #fff;
+}
+
+@media (max-width: 768px) {
+    .split-feature .media {
+        height: auto;
+        overflow: visible;
+        background: #fff;
+    }
+
+    .split-feature .media img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+        display: block;
+    }
+}
