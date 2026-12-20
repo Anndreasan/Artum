@@ -970,3 +970,24 @@ footer {
         object-fit: contain !important;
     }
 }
+
+@media (max-width: 1024px) {
+    .featured-gallery {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .featured-gallery-large,
+    .featured-gallery-small {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .featured-gallery img {
+        width: 100%;
+        height: auto;
+        display: block;
+        object-fit: contain;
+    }
+}
