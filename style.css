@@ -652,7 +652,7 @@ textarea { resize:vertical; }
 .feature-story-image img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: contain;
     display: block;
 }
 
@@ -951,5 +951,22 @@ footer {
         height: auto;
         object-fit: contain;
         display: block;
+    }
+}
+
+@media (max-width: 768px) {
+    .feature-story-image {
+        height: auto !important;
+        max-height: none !important;
+        aspect-ratio: auto !important;
+        overflow: visible !important;
+    }
+
+    .feature-story-image img {
+        display: block;
+        width: 100%;
+        height: auto !important;
+        max-height: none !important;
+        object-fit: contain !important;
     }
 }
